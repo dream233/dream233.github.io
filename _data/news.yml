@@ -3,6 +3,9 @@
 # text 支持 Markdown 语法（链接、加粗等）
 # ============================================================
 
+- date: 2026-11-26
+  text: "Two co-authored benchmark papers are coming soon. **WebsiteBench** tests whether AI agents can explore an unfamiliar website through a browser and rebuild it as a working full-stack site. **RSIBench** tests whether agents can improve their own harnesses, and whether those gains carry over to unseen tasks."
+
 - date: 2026-10-27
   text: "Meet [ReGE](https://github.com/TIGER-AI-Lab/ReGE), which efficiently consolidates an agent's past attempts at a task into guidance that helps the same model do better on later attempts, letting GPT-5.6-Luna match GPT-5.6-Sol at only 28% of Sol's cost. Read the [paper](https://arxiv.org/abs/2610.33861) or visit the [project page](https://tiger-ai-lab.github.io/ReGE/)."
 

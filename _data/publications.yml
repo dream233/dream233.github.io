@@ -17,6 +17,22 @@
 #   links        （可选）链接按钮列表，label 任意写，想加几个加几个
 # ============================================================
 
+- title: "WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?"
+  authors: "Author list to be announced"
+  year: 2026
+  venue: "Coming soon"
+  venue_color: "#6c757d"
+  preview: websitebench.webp
+  preview_thumb: websitebench-thumb.webp
+
+- title: "RSIBench: Can AI Agents Improve Their Own Harnesses?"
+  authors: "Author list to be announced"
+  year: 2026
+  venue: "Coming soon"
+  venue_color: "#6c757d"
+  preview: rsibench.webp
+  preview_thumb: rsibench-thumb.webp
+
 - title: "ReGE: Stronger Agents through Experience Synthesis"
   authors: "Jiarong Liang, Yubo Wang, Zijie Liu, Yuxuan Zhang, Ping Nie, Wenhu Chen"
   year: 2026
