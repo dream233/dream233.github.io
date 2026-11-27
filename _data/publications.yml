@@ -24,6 +24,10 @@
   venue_color: "#6c757d"
   preview: websitebench.webp
   preview_thumb: websitebench-thumb.webp
+  links:
+    - { label: "Website", url: "https://website-bench.com/" }
+    - { label: "Code", url: "https://github.com/TIGER-AI-Lab/WebsiteBench" }
+    - { label: "HuggingFace", url: "https://huggingface.co/datasets/TIGER-Lab/WebsiteBench" }
 
 - title: "RSIBench: Can AI Agents Improve Their Own Harnesses?"
   authors: "Author list to be announced"
