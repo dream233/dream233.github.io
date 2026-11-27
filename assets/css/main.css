@@ -675,8 +675,10 @@ a.pub-venue:hover {
 }
 
 .cv-frame {
+  display: block;
   width: 100%;
-  height: 82vh;
+  /* 一页 US Letter（8.5 × 11）按宽度铺满时刚好完整显示，多出的 0.75 留给阅读器工具栏 */
+  aspect-ratio: 8.5 / 11.75;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--surface);
